@@ -1,7 +1,3 @@
-# Titulo do documento
+# Zica Delivery
 
-## O professor e lindo :D
-
-### Os meus alunos são lindos!!
-
-Zica Delivery™
+Descrição: Um aplicativo unico de entrega de refrigerantes e sucos.
